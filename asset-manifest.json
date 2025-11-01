@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/goit-react-hw-04-phonebook/static/css/main.14ce1d45.css",
+    "main.js": "/goit-react-hw-04-phonebook/static/js/main.cea22a66.js",
+    "static/media/background-image.jpg": "/goit-react-hw-04-phonebook/static/media/background-image.eefa42dbfddba2be9b7b.jpg",
+    "index.html": "/goit-react-hw-04-phonebook/index.html",
+    "main.14ce1d45.css.map": "/goit-react-hw-04-phonebook/static/css/main.14ce1d45.css.map",
+    "main.cea22a66.js.map": "/goit-react-hw-04-phonebook/static/js/main.cea22a66.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.14ce1d45.css",
+    "static/js/main.cea22a66.js"
+  ]
+}
